@@ -442,7 +442,7 @@ Lost & Found Kampus dirancang responsif sehingga dapat diakses melalui desktop, 
 
 ## 👥 Pengembang
 
-### Tim Engineer Betina
+### Tim Engineer Betina - kelompok 5
 
 1. **Latifatus Zahro - 230170107** — Project Manager & Full Stack
 2. **Nurul Hikmah - 230170187** — Analyst
