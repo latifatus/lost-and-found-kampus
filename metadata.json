@@ -1,0 +1,7 @@
+{
+  "name": "Lost & Found Kampus",
+  "description": "Aplikasi web terpadu civitas akademika untuk melaporkan, memverifikasi, mencari, mengklaim, dan mengembalikan barang hilang di lingkungan kampus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
