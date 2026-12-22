@@ -134,7 +134,7 @@ Lost & Found Kampus dikembangkan menggunakan teknologi berikut:
 | **Vite** | Build tool & dev server frontend |
 | **Lucide React & Motion** | Ikon antarmuka dan animasi transisi |
 | **Geolocation API** | Pembacaan koordinat GPS (*Latitude, Longitude*, akurasi) dari browser |
-| **Laravel 11** | Framework backend REST API |
+| **Laravel 12** | Framework backend REST API |
 | **PHP (>= 8.2)** | Bahasa pemrograman backend |
 | **Laravel Sanctum** | Autentikasi berbasis Bearer Token |
 | **MySQL / MariaDB** | Sistem manajemen database |
